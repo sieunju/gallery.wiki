@@ -122,3 +122,149 @@ Custom FileName, Custom File Format Overriding Func Type
 
 ---
 
+### copyBitmapToFile(bitmap: Bitmap, fos: FileOutputStream)
+> Copy the bitmap to a file.
+
+---
+### deleteFile(path: String?)
+> DeleteFile
+
+- Return Type
+    - Boolean
+    - Success True, Fail False
+---
+
+### deleteCacheDirectory()
+> Delete Cache Directory
+
+- Return Type
+    - Boolean
+    - Success True, Fail False
+---
+
+### ratioResizeBitmap(bitmap: Bitmap, width: Int, height: Int)
+> A function that resizes the bitmap according to the ratio. Calculate the desired width and height value and resize it to the largest value according to the ratio. It's a logic similar to ImageView centerCrop.
+
+- Parameter
+    - width -> Resize Width
+    - height -> Resize Height
+
+- Return Type
+    - Bitmap
+---
+
+### createTempFile()
+> create Temp File .jpg 
+
+---
+
+### createFile(name: String, suffix: String)
+> create Temp File Custom File Format
+
+---
+
+### getFlexibleImageToBitmap(originalBitmap: Bitmap, srcRect: RectF, width: Int, height: Int)
+> Return to bitmap according to the settings edited in 'Flexible ImageEditView'.
+
+- Parameter
+    - srcRect
+        - FlexibleImageEditView Edit State Item 
+        - @see FlexibleImageEditView.getStateItem()
+    - width
+        - FlexibleImageEditView Root Width
+    - height
+        - FlexibleImageEditView Root Height
+
+- Return Type
+    - Bitmap
+
+### getFlexibleImageToBitmap(originalBitmap: Bitmap, srcRect: RectF, width: Int, height: Int, @colorInt color: Int)
+> getFlexibleImageToBitmap Function Custom Background Color Type.
+
+- Return Type
+    - Bitmap
+
+---
+### saveBitmapToFile(bitmap: Bitmap)
+> Save Bitmap File Completed File Info Return.  
+File Location Cache Directory
+
+- Return Type
+    - File (Nullable)
+
+### getCropImageEditToBitmap(editModel: CropImageEditModel)
+> Return to bitmap according to the settings edited in 'CropImageEditView'.
+
+- Parameter Data Model
+```kotlin
+data class CropImageEditModel(
+    val bitmap: Bitmap?,
+    val points: FloatArray,
+    val degreesRotated: Int,
+    val fixAspectRatio: Boolean,
+    val aspectRatioX: Int,
+    val aspectRatioY: Int,
+    val flipHorizontally: Boolean,
+    val flipVertically: Boolean
+)
+```
+
+- Return Type
+    - Bitmap (Nullable)
+
+### getCropImageEditToBitmap(parameter...)
+> Return to bitmap according to the settings edited in 'CropImageEditView'.   
+Not CropImageEditModel Type
+
+- Parameter
+    - originalBitmap: Bitmap?
+    - points: FloatArray
+    - degreesRotated: Int
+    - fixAspectRatio: Boolean
+    - aspectRatioX: Int
+    - aspectRatioY: Int
+    - flipHorizontally: Boolean
+    - flipVertically: Boolean
+
+- Return Type
+    - Bitmap (Nullable)
+
+---
+
+### createGalleryPhotoUri(authority: String)
+> A function that generates the uri required by the camera.
+
+- Parameter
+    - authority: String
+    - Example. 'com.gallery.example.provider'
+    ```xml
+    <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.gallery.example.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    ```
+
+- Return Type
+    - Uri (Nullable)
+
+---
+
+### saveGalleryPicture(pictureUri: String, name: String)
+> A function that takes pictures from a camera and saves them in a gallery.
+
+- Parameter
+    - pictureUri: String (@see createGalleryPhotoUri Uri)
+    - name: String (Save File Name)
+
+- Return Type
+    - Pair Boolean, String
+    - Success True, PictureUri
+    - Fail False, Error Message
+    
+---
+
