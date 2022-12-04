@@ -25,11 +25,10 @@ fun provideGalleryCore(
 ): GalleryProvider = Factory.create(context)
 ```
 
-## Summary
-### public methods
+## public methods
 
-#### fetchDirectories()
-Find information about the album in the gallery.
+### fetchDirectories()
+> Find information about the album in the gallery.
 
 - Return Type
     - List GalleryFilterData
@@ -42,9 +41,9 @@ Find information about the album in the gallery.
     val count: Int // Album Total Count
     )
     ```
-
-#### fetchGallery(params: GalleryQueryParameter)
-Find information about the album you want to view in the gallery.
+---
+### fetchGallery(params: GalleryQueryParameter)
+> Find information about the album you want to view in the gallery.
 - Parameter Data Model
 ```kotlin
 class GalleryQueryParameter {
@@ -55,46 +54,52 @@ class GalleryQueryParameter {
 - Return Type
     - Cursor
 
-#### fetchGallery()
-Search for all the pictures in the gallery.
+---
+
+### fetchGallery()
+> Search for all the pictures in the gallery.
 - Return Type
     - Cursor
+---   
 
-#### cursorToPhotoUri(cursor: Cursor)
-Converter Current Cursor -> Images Local Uri content://
+### cursorToPhotoUri(cursor: Cursor)
+> Converter Current Cursor -> Images Local Uri content://
 
 - Return Type
     - String (Nullable)
 - Return Example
     - content://....
 
-#### pathToBitmap(path: String)
-Converter Local Path -> Bitmap
+---
+
+### pathToBitmap(path: String)
+> Converter Local Path -> Bitmap
+- Return Type
+    - Bitmap
+- Return Exception
+    - IOException, IllegalArgumentException, FileNotFoundException
+
+---
+### pathToBitmap(path: String, limitWidth: Int)
+> Converter Local Path -> Resize Bitmap (Limit Width Type)
 
 - Return Type
     - Bitmap
 - Return Exception
     - IOException, IllegalArgumentException, FileNotFoundException
 
-#### pathToBitmap(path: String, limitWidth: Int)
-Converter Local Path -> Resize Bitmap
-Limit Width Type.
+---
+### pathToBitmap(@DrawableRes resId: Int)
+> Converter Local Drawable Resource Id -> Bitmap
 
 - Return Type
     - Bitmap
 - Return Exception
     - IOException, IllegalArgumentException, FileNotFoundException
 
-#### pathToBitmap(@DrawableRes resId: Int)
-Converter Local Drawable Resource Id -> Bitmap
-
-- Return Type
-    - Bitmap
-- Return Exception
-    - IOException, IllegalArgumentException, FileNotFoundException
-
-#### bitmapToMultipart(bitmap: Bitmap, name: String)
-Converter Bitmap -> okhttp3.MultipartBody.Part 
+---
+### bitmapToMultipart(bitmap: Bitmap, name: String)
+> Converter Bitmap -> okhttp3.MultipartBody.Part.  
 File Format .jpg
 
 - Parameter 'name'
@@ -102,8 +107,10 @@ File Format .jpg
 - Return Type
     - okhttp3.MultipartBody.part
 
-#### bitmapToMultipart(bitmap: Bitmap, name: String, fileName: String, suffix: String)
-Converter Bitmap -> okhttp3.MultipartBody.Part
+---
+
+### bitmapToMultipart(bitmap: Bitmap, name: String, fileName: String, suffix: String)
+> Converter Bitmap -> okhttp3.MultipartBody.Part.  
 Custom FileName, Custom File Format Overriding Func Type
 
 - Parameter 
@@ -113,25 +120,5 @@ Custom FileName, Custom File Format Overriding Func Type
 - Return Type
     - okhttp3.MultipartBody.part
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+---
 
