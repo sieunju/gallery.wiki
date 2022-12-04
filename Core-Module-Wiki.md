@@ -1,4 +1,3 @@
-# Core Module
 > Util related modules required to use the Gallery.
 
 ## Developer Guide
