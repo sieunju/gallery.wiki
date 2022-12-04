@@ -53,8 +53,6 @@ class GalleryQueryParameter {
 - Return Type
     - Cursor
 
----
-
 ### fetchGallery()
 > Search for all the pictures in the gallery.
 - Return Type
@@ -78,7 +76,6 @@ class GalleryQueryParameter {
 - Return Exception
     - IOException, IllegalArgumentException, FileNotFoundException
 
----
 ### pathToBitmap(path: String, limitWidth: Int)
 > Converter Local Path -> Resize Bitmap (Limit Width Type)
 
@@ -87,7 +84,6 @@ class GalleryQueryParameter {
 - Return Exception
     - IOException, IllegalArgumentException, FileNotFoundException
 
----
 ### pathToBitmap(@DrawableRes resId: Int)
 > Converter Local Drawable Resource Id -> Bitmap
 
@@ -105,8 +101,6 @@ File Format .jpg
     - MultipartBody key Name
 - Return Type
     - okhttp3.MultipartBody.part
-
----
 
 ### bitmapToMultipart(bitmap: Bitmap, name: String, fileName: String, suffix: String)
 > Converter Bitmap -> okhttp3.MultipartBody.Part.  
@@ -131,7 +125,6 @@ Custom FileName, Custom File Format Overriding Func Type
 - Return Type
     - Boolean
     - Success True, Fail False
----
 
 ### deleteCacheDirectory()
 > Delete Cache Directory
@@ -154,8 +147,6 @@ Custom FileName, Custom File Format Overriding Func Type
 
 ### createTempFile()
 > create Temp File .jpg 
-
----
 
 ### createFile(name: String, suffix: String)
 > create Temp File Custom File Format
