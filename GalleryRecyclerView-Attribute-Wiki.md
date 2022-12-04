@@ -1,4 +1,5 @@
-
+### GalleryViewHolder in Selected UI Reference
+<img width="348" alt="스크린샷 2022-12-04 오후 8 23 44" src="https://user-images.githubusercontent.com/33802191/205487748-02a96ec0-618e-4cbc-8512-66898537bbde.png">.  
 
 
 - galleryCameraVisible (Boolean)
