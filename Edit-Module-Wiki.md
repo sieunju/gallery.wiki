@@ -1,5 +1,9 @@
 > A library that helps you edit images imported from your gallery.
 
+|CropImageEditView|FlexibleImageEditView|
+|---|---|
+|![crop_image_edit_view](https://user-images.githubusercontent.com/33802191/205473714-c513d8e8-9ab8-436c-99cd-3a2775620933.gif)|![flexibleimage_example](https://user-images.githubusercontent.com/33802191/205475538-9446da12-e997-49e7-84bb-d88330087ef5.gif)|
+
 # Developer Guide
 # public class
 ## CropImageEditView
