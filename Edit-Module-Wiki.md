@@ -1,4 +1,3 @@
-# Edit Module
 > A library that helps you edit images imported from your gallery.
 
 # Developer Guide
