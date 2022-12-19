@@ -1,4 +1,8 @@
-> This library makes it easy to process your gallery with RecyclerView.
+> This library makes it easy to process your gallery with RecyclerView.   
+
+> Avoid using 'GalleryRecyclerView' as much as possible because it is the screen that requires custom the most in the app service.
+> Rather, copy the example code and use it according to the app service.🥰
+
 <img width="347" alt="스크린샷 2022-12-04 오후 8 47 58" src="https://user-images.githubusercontent.com/33802191/205488652-2ae59e4c-7f0b-4f17-9803-d8ec4ea9a5d6.png">
 
 # Developer Guide
