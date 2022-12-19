@@ -93,6 +93,16 @@ class GalleryQueryParameter {
     - IOException, IllegalArgumentException, FileNotFoundException
 
 ---
+### pathToMultipart(path: String, name: String, resizeWidth: Int)
+> Converter Contents Path to Multipart
+
+- Return Type
+    - MultipartBody.Part
+- Return Exception
+    - NullPointerException, IllegalArgumentException
+
+
+---
 ### bitmapToMultipart(bitmap: Bitmap, name: String)
 > Converter Bitmap -> okhttp3.MultipartBody.Part.  
 File Format .jpg
@@ -153,6 +163,12 @@ Custom FileName, Custom File Format Overriding Func Type
 
 ---
 
+### getFlexibleImageToBitmap(originalImagePath: String, flexibleItem: FlexibleStateItem)
+> Return to bitmap according to the settings edited in 'Flexible ImageEditView'.
+
+- Return Type
+    - Bitmap
+
 ### getFlexibleImageToBitmap(originalBitmap: Bitmap, srcRect: RectF, width: Int, height: Int)
 > Return to bitmap according to the settings edited in 'Flexible ImageEditView'.
 
@@ -173,6 +189,12 @@ Custom FileName, Custom File Format Overriding Func Type
 
 - Return Type
     - Bitmap
+
+### getFlexibleImageToMultipart(originalImagePath: String, flexibleItem: FlexibleStateItem, multipartKey: String
+> FlexibleImageView Capture Bitmap And MultipartBody
+
+- Return Exception
+    - NullPointerException, IllegalArgumentException
 
 ---
 ### saveBitmapToFile(bitmap: Bitmap)
