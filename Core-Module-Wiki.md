@@ -279,3 +279,14 @@ Not CropImageEditModel Type
     - Fail False, Error Message
     
 ---
+
+### getImageType(imagePath: String)
+> This function returns the image type.
+
+- Parameter
+    - imagePath: String ex) content://media/external/images/media/1
+
+- Return Type
+    - ImageType (Camera, ScreenShot, Etc)
+
+
